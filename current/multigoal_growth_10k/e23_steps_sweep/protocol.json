@@ -1,0 +1,254 @@
+{
+  "experiment": "CLFM-E23",
+  "e20_protocol_sha256": "6be9258f64d1bbfb50eff97a0d2769813e38ad8523f68b75088bbdef218a31e4",
+  "sha256": {
+    "current/multigoal_growth_10k/repartition_v2/dataset_10k_repartitioned.npz": "ce7d25593da75d8ed5d38d8d48d8cbf73f6ff868bdd658a80285b1883af7f4c9",
+    "current/multigoal_growth_10k/repartition_v2/tasks.json": "01dbd1a4f24b4e1bf8626ffeb2ce93ba35df9a223f2f429fb27c584f585e0a18",
+    "current/multigoal_growth_10k/stage_2/surrogate10k.npz": "14213b970895aa83bc8d472a08fd078058f603d5d9cc8a7243412b6da4b40a60",
+    "current/multigoal_growth_10k/stage_3_unseen_tasks/coordinates.npz": "765af805fc5c5f56dfca9bde1d7f8f0f159e3754be3fe5ae3259c6d4ffc0ea32",
+    "current/multigoal_growth_10k/stage_3_unseen_tasks/cfm_phys.npz": "117b21bc3af18a4df64e13d061a20c27f35b86ed62880ac48faf191c9eff5b22",
+    "current/multigoal_growth_10k/stage_3_unseen_tasks/cfm_base.npz": "c4a30e60795e56e35b5004d72237123d531cfb8c88b5c0f9c71d4d18e8e27298",
+    "airfoil_baseline/tools/xfoil.exe": "c17342f84ae260c2b11a74cd0e2fb8189a5f8954c6bb7a8467a0f27055c7faea",
+    "starts_32_gaussian.json": "d83e29ac7333873cd172afe20ac488fd8215fc03783016f00279c23ba451c7a5",
+    "start_screening_queries.json": "a846ce5ce373207c4cb033682f8d10de52cf9bbd38f80b1900cf154a06dc0e7b"
+  },
+  "start_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "start_source": 20261201,
+  "solver": {
+    "alpha_deg": [
+      2.5,
+      3.0,
+      3.5
+    ],
+    "mach": 0.2,
+    "reynolds": 1000000.0,
+    "ncrit": 9.0,
+    "panels": 79,
+    "iterations": 200,
+    "cold_start_each_operating_point": true,
+    "trailing_edge_gap_chord": 0.0,
+    "timeout": 12.0
+  },
+  "cache": {
+    "surface_rms_tolerance": 1e-10,
+    "initial": "Shared selected-start screening result in real arms"
+  },
+  "point_budget": null,
+  "step_peak": null,
+  "geometry": "Full-chord certificate (29), spar thickness (91), spar area (1)",
+  "p1": {
+    "history": 18,
+    "spans": [
+      3,
+      5
+    ],
+    "history_radius": 0.012,
+    "history_decay": 0.006,
+    "history_min_chord": 0.0004,
+    "probes": 6,
+    "probe_radius": 0.006,
+    "probe_decay": 0.004,
+    "probe_min_chord": 0.00015,
+    "probe_weight": 2.0,
+    "ridge": 0.01,
+    "row_cap": 0.6,
+    "row_floor": 1e-06,
+    "coordinates": "raw CST and physical y"
+  },
+  "p2": {
+    "smooth_gain": 0.35,
+    "smooth_eps": 0.02,
+    "nominal_weight": [
+      0.045,
+      2.4
+    ],
+    "balance": [
+      0.5,
+      6.5
+    ]
+  },
+  "p4": {
+    "tolerance_multiplier": 0.85,
+    "damping": 0.25,
+    "mean_drag": 0.6,
+    "worst_drag": 0.4,
+    "worst_smooth_temperature": 0.2,
+    "curve_soft_weight": 0.08,
+    "scales": [
+      1.0,
+      0.5,
+      0.25
+    ],
+    "mean_drag_slack": 1e-05
+  },
+  "bias_radius": 0.004,
+  "final": "Independent, charged 3 point calls",
+  "variants": {
+    "n10": {
+      "flow": "phys",
+      "real": true,
+      "refined": true,
+      "learned": true,
+      "opened": false,
+      "n": 10,
+      "step_z": 0.272,
+      "spans": [
+        1,
+        2
+      ],
+      "dt": 0.1
+    },
+    "n20": {
+      "flow": "phys",
+      "real": true,
+      "refined": true,
+      "learned": true,
+      "opened": false,
+      "n": 20,
+      "step_z": 0.136,
+      "spans": [
+        1,
+        2
+      ],
+      "dt": 0.05
+    },
+    "n32": {
+      "flow": "phys",
+      "real": true,
+      "refined": true,
+      "learned": true,
+      "opened": false,
+      "n": 32,
+      "step_z": 0.085,
+      "spans": [
+        2,
+        4
+      ],
+      "dt": 0.03125
+    },
+    "n50": {
+      "flow": "phys",
+      "real": true,
+      "refined": true,
+      "learned": true,
+      "opened": false,
+      "n": 50,
+      "step_z": 0.054400000000000004,
+      "spans": [
+        2,
+        4
+      ],
+      "dt": 0.02
+    }
+  },
+  "archived_reference": {
+    "arm": "stepwise_p1_p2_p4_phys",
+    "n": 100,
+    "dt": 0.01,
+    "step_z": 0.0272,
+    "spans": [
+      3,
+      5
+    ]
+  },
+  "archive_input_sha256": {
+    "cases.csv": "85b659140034541914ee22ee186f4d0caf664bdd12d42f9c4ac78001ac057153",
+    "case_00_stepwise_p1_p2_p4_phys.json": "f49aabcc537f206318ac7270d47d7cef5e41e0ce3c736f0b3353a89b8f75b545",
+    "queries_00_stepwise_p1_p2_p4_phys.json": "10ab51a4458c341c52b0e9f216072cf008c628eec0e4e28fc819eb2c2ecadcf8",
+    "case_01_stepwise_p1_p2_p4_phys.json": "3122dfca39b9d8f82c245a73ebcfd3748e30cfb1c58a16dd8a4863c62efb0bab",
+    "queries_01_stepwise_p1_p2_p4_phys.json": "842e94ae3dfd98a500f0f7aeac0528bd395ee740427d97c37764b06e40690d8c",
+    "case_02_stepwise_p1_p2_p4_phys.json": "623eaac99d583124910070b4b67f0a298875e803fed113822502d48b9006feaa",
+    "queries_02_stepwise_p1_p2_p4_phys.json": "67858e5a9701b8a46d8f52b10d4853c0e5a5c795ba2cd83b2ac4e19ff8f3d4f8",
+    "case_03_stepwise_p1_p2_p4_phys.json": "662789b6650eea25983df4f706fb7b316835dc0621d5ae57bc4dd8de20034cd0",
+    "queries_03_stepwise_p1_p2_p4_phys.json": "1f5dcc27fd9d09a710f5d30e9f17d647c0f9556915326a0962ebe2ca2c48fd32",
+    "case_04_stepwise_p1_p2_p4_phys.json": "d1902f2d27d483760ab885ce2602e3d3eeeb6c458df97a9230dbf8204aa95323",
+    "queries_04_stepwise_p1_p2_p4_phys.json": "e57051adaf980ed94edca5520ec70495d174bed428bb32f8032e6834bd7ce859",
+    "case_05_stepwise_p1_p2_p4_phys.json": "e9b76633f2d7d51d52c9efebc69d543a426266427fe51962487ba719fac331d9",
+    "queries_05_stepwise_p1_p2_p4_phys.json": "d2d23f424f5463b792cf50c3b1510ffe306c69ea50cc18ddfebc2bbc2cd06427",
+    "case_06_stepwise_p1_p2_p4_phys.json": "2ff9c5a248b68e7a6d5e9c21d967dc4b9be42ee4f5b77e8871f344649fffe265",
+    "queries_06_stepwise_p1_p2_p4_phys.json": "5dcce13e5fd4da0df53f7596f6e9c1b07e69ede4961dd268db103858a4dd9aff",
+    "case_07_stepwise_p1_p2_p4_phys.json": "6527dd34cb36806562df110899bf62366bb21864ac7930e64eabddee84568e65",
+    "queries_07_stepwise_p1_p2_p4_phys.json": "5f9bba8effc17664c2c9cecf8a6c0ce4972d2aebe692773617c7d68cceaa703f",
+    "case_08_stepwise_p1_p2_p4_phys.json": "465e4656634ba9762ce984fd42d717e82aa611b13a7546cc05d992134bba1e1f",
+    "queries_08_stepwise_p1_p2_p4_phys.json": "7f86bae74b5e2567b1ad4ea4f4a92681ee48c58ea0f3d75d66816090cf62f563",
+    "case_09_stepwise_p1_p2_p4_phys.json": "f3e94b8e894038e6ddea6e3266c9df9bd0211ea0c85de4d2210f6bcf0d17dbbc",
+    "queries_09_stepwise_p1_p2_p4_phys.json": "6b60c5eb0865ec2ac18a44cead7b16a3d748e6f2deb5c8f3ae63c845d27d659f",
+    "case_10_stepwise_p1_p2_p4_phys.json": "cb30eca36ebdb323b619d26e7812b2eb7c471fa1a6e7b543963f9f2afee80b85",
+    "queries_10_stepwise_p1_p2_p4_phys.json": "eb12ff04649ea9dcec38e116b85e532552616220857014cad90b0081966f5e0a",
+    "case_11_stepwise_p1_p2_p4_phys.json": "91b9c6ea198b767d4e83882b02dc87edd69d50072f9f948f1fa8b377a40474fe",
+    "queries_11_stepwise_p1_p2_p4_phys.json": "aeea8457d18642d6588992c95c37c71e97de732680c4a45512055aba217a92cc",
+    "case_12_stepwise_p1_p2_p4_phys.json": "2d765ab6defede4ea2b652cdf971bc603d6d1f961f6b962d98866b8bd1ed4cd1",
+    "queries_12_stepwise_p1_p2_p4_phys.json": "a2708b5beeccad078b2665e269cb6377a53874a81afb189cb34a9bf98bbcfa3e",
+    "case_13_stepwise_p1_p2_p4_phys.json": "0b2b70350d9b139109f2edf102dea3dc0d0c38b0a564eb4deaebbbbc867b79e7",
+    "queries_13_stepwise_p1_p2_p4_phys.json": "0386642bcfa6f64bce7921de7d32d0f1bef435c9a78d951a59b38fbd483533f8",
+    "case_14_stepwise_p1_p2_p4_phys.json": "ba0d0f568af38defa662505cc23fd9b115806ebc0fbf36a2944207f216f0c577",
+    "queries_14_stepwise_p1_p2_p4_phys.json": "8b209aea4d6843bad28d6eef7687a6d9dedde7b56821e1ccd4a214d456fff7d3",
+    "case_15_stepwise_p1_p2_p4_phys.json": "b417a1ee5414b32d8c5884dcbd3f9b185e693f3877646b19a064bfff8d6a7f97",
+    "queries_15_stepwise_p1_p2_p4_phys.json": "8ca0aab954241d3d6255d83e1556029db58ddd1bfc7155202d51108b5f3a47a5",
+    "case_16_stepwise_p1_p2_p4_phys.json": "9ba662ae0f2da6796d47f4d75d79b702111c60cd1e5196d15906b9ae191abafd",
+    "queries_16_stepwise_p1_p2_p4_phys.json": "038c2806712909094a3285e01180f51dd1d9849521a89c1b852dd1e77aa041cd",
+    "case_17_stepwise_p1_p2_p4_phys.json": "b0b358e8992f5ec9405ef9c57ca6aca8bf4e87a8a5753c7fb7f8d68d715bb68c",
+    "queries_17_stepwise_p1_p2_p4_phys.json": "6395a2892efd909bc6629580845edf76fa631b421dbca740cfe0e284354e302c",
+    "case_18_stepwise_p1_p2_p4_phys.json": "169642eb47baa9f6541084a6ebd1d978ccdafdf79d34bc69e0b628d2685d73cb",
+    "queries_18_stepwise_p1_p2_p4_phys.json": "e312275c43ac591ecf7547696b5fea0a8bf94668f7753b20291985418a53cde4",
+    "case_19_stepwise_p1_p2_p4_phys.json": "90f1225af2b08a09fcf82f2deab48aa2966100e12527aaa371e3c90301823005",
+    "queries_19_stepwise_p1_p2_p4_phys.json": "89c1c329c82d72b159c705e765a052ac2129c52c5e0ec0a6f56d51922877e7ca",
+    "case_20_stepwise_p1_p2_p4_phys.json": "cead656fbeb66af5c2dbca644456b22dfcab52785d994d1d8d4d6f180c167242",
+    "queries_20_stepwise_p1_p2_p4_phys.json": "f0785c1eac4995098c4dd57e19e51013bf67cab8cc3c1b9baf51801690659219",
+    "case_21_stepwise_p1_p2_p4_phys.json": "1658c84009018e25509698698c7acdddfd9242ccbf87fa610a6e204f4c30ef07",
+    "queries_21_stepwise_p1_p2_p4_phys.json": "f2975d8dac69d465b57b07800da11cbee8776ac7e5ecbcf5a5dbbb01a36f6488",
+    "case_22_stepwise_p1_p2_p4_phys.json": "a86024eb374680253634f7c080972e9bf3885e89120e68273d6940509b9164d9",
+    "queries_22_stepwise_p1_p2_p4_phys.json": "d067a026bf32151467a53e9694361d87345620d4a52985d3763758a5d9851988",
+    "case_23_stepwise_p1_p2_p4_phys.json": "918230d516cec9ba149a67aa23f0a8b26d9cf32c7709ac20f01fa91e7aca0616",
+    "queries_23_stepwise_p1_p2_p4_phys.json": "919172bcb0a6054f020cd752bcc9903ccb83e1d172c94772ca2b7f6b51fa1490",
+    "case_24_stepwise_p1_p2_p4_phys.json": "3c8e42e5ae168d021eb0e8051fb3b22110bb70670c583b0a0b34f0b408d51486",
+    "queries_24_stepwise_p1_p2_p4_phys.json": "96f4cd0d1fcb0d1adc41b088fc9db9e3ec0efa4eadcb1ff0915a11418f9896e5",
+    "case_25_stepwise_p1_p2_p4_phys.json": "83c578b9ed38630ff9dc7c2042c02526f6daf0524e46374f086e568fcf3573ec",
+    "queries_25_stepwise_p1_p2_p4_phys.json": "c9648b0a216ffc26ee332068635e19973e3d7e03c2d8b0ac7d56cc7f3067c76a",
+    "case_26_stepwise_p1_p2_p4_phys.json": "f00c26c161a3ab157d542cbdd6f4c7972e74452c6d962ba082611eb81186c716",
+    "queries_26_stepwise_p1_p2_p4_phys.json": "f33f5848ae6280b76b3fc431498732df7f7a553f1aead5ec8464d2397679cd85",
+    "case_27_stepwise_p1_p2_p4_phys.json": "2a2e4c582bd09b567970132130caaaf2275c1caf56a764c1047ed0aab86db285",
+    "queries_27_stepwise_p1_p2_p4_phys.json": "451ff2221680c9f15d708e2031562e7cbf3d47dfbde3dbe346b171358e4fe7c0",
+    "case_28_stepwise_p1_p2_p4_phys.json": "2b1cc3468ac6e8bf7d37d8b2a832426924575ad2b37d6fb411500a6ac5714e4b",
+    "queries_28_stepwise_p1_p2_p4_phys.json": "54836b551bce521647383047a2241e5c6410c38ea2597ba897cca099e73e9eba",
+    "case_29_stepwise_p1_p2_p4_phys.json": "9b299296e03234a2894d7416a345716b906178f6d2b7421ba72fb78496bf30fa",
+    "queries_29_stepwise_p1_p2_p4_phys.json": "d2a98be7566f2f5826d9b66ea5c2fef8d1b23b740d09c751bc74bb0e5c099766",
+    "case_30_stepwise_p1_p2_p4_phys.json": "879cdc465c848111ed3f079b3d262e8f9e1776db2a702fcf0e4cd147e0c2a2b4",
+    "queries_30_stepwise_p1_p2_p4_phys.json": "371a9466e8d59ce9a3dcec4710777d1a70cade15d4ced49eb38cc8faf16da13e",
+    "case_31_stepwise_p1_p2_p4_phys.json": "bbe41c37c6f0e74e3fe3d133e8d3ae4bd950b315aed1f4b11d290b4c12d294d2",
+    "queries_31_stepwise_p1_p2_p4_phys.json": "7581181e62d23d62cdce83e7208b45a1727cd52d49eaa85e04a704e8c73593bb"
+  }
+}

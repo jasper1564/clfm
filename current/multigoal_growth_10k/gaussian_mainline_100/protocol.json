@@ -1,0 +1,135 @@
+{
+  "experiment": "CLFM-E20",
+  "sha256": {
+    "current/multigoal_growth_10k/repartition_v2/dataset_10k_repartitioned.npz": "ce7d25593da75d8ed5d38d8d48d8cbf73f6ff868bdd658a80285b1883af7f4c9",
+    "current/multigoal_growth_10k/repartition_v2/tasks.json": "01dbd1a4f24b4e1bf8626ffeb2ce93ba35df9a223f2f429fb27c584f585e0a18",
+    "current/multigoal_growth_10k/stage_2/surrogate10k.npz": "14213b970895aa83bc8d472a08fd078058f603d5d9cc8a7243412b6da4b40a60",
+    "current/multigoal_growth_10k/stage_3_unseen_tasks/coordinates.npz": "765af805fc5c5f56dfca9bde1d7f8f0f159e3754be3fe5ae3259c6d4ffc0ea32",
+    "current/multigoal_growth_10k/stage_3_unseen_tasks/cfm_phys.npz": "117b21bc3af18a4df64e13d061a20c27f35b86ed62880ac48faf191c9eff5b22",
+    "current/multigoal_growth_10k/stage_3_unseen_tasks/cfm_base.npz": "c4a30e60795e56e35b5004d72237123d531cfb8c88b5c0f9c71d4d18e8e27298",
+    "airfoil_baseline/tools/xfoil.exe": "c17342f84ae260c2b11a74cd0e2fb8189a5f8954c6bb7a8467a0f27055c7faea",
+    "starts_32_gaussian.json": "d83e29ac7333873cd172afe20ac488fd8215fc03783016f00279c23ba451c7a5",
+    "start_screening_queries.json": "a846ce5ce373207c4cb033682f8d10de52cf9bbd38f80b1900cf154a06dc0e7b"
+  },
+  "seed": 20261201,
+  "pool": {
+    "count": 400,
+    "spread": 1.6,
+    "min_training_rms": 0.00055,
+    "within_task_spacing": 0.003,
+    "preset_tasks": 4,
+    "starts_per_task": 8,
+    "retain_initial_nonconvergence": true,
+    "reachable_bank_screen": false
+  },
+  "arms": {
+    "open_cfm_phys": {
+      "flow": "phys",
+      "real_feedback": false,
+      "p2_p4": false,
+      "p1": false
+    },
+    "proxy_closed_phys": {
+      "flow": "phys",
+      "real_feedback": false,
+      "p2_p4": false,
+      "p1": false
+    },
+    "stepwise_base_phys": {
+      "flow": "phys",
+      "real_feedback": true,
+      "p2_p4": false,
+      "p1": false
+    },
+    "stepwise_p2_p4_phys": {
+      "flow": "phys",
+      "real_feedback": true,
+      "p2_p4": true,
+      "p1": false
+    },
+    "stepwise_p1_p2_p4_phys": {
+      "flow": "phys",
+      "real_feedback": true,
+      "p2_p4": true,
+      "p1": true
+    },
+    "stepwise_p2_p4_cfm_base": {
+      "flow": "base",
+      "real_feedback": true,
+      "p2_p4": true,
+      "p1": false
+    }
+  },
+  "steps": 100,
+  "step_z": 0.0272,
+  "step_peak": null,
+  "point_budget": null,
+  "bias_radius": 0.004,
+  "solver": {
+    "alpha_deg": [
+      2.5,
+      3.0,
+      3.5
+    ],
+    "mach": 0.2,
+    "reynolds": 1000000.0,
+    "ncrit": 9.0,
+    "panels": 79,
+    "iterations": 200,
+    "cold_start_each_operating_point": true,
+    "trailing_edge_gap_chord": 0.0,
+    "timeout": 12.0
+  },
+  "final": "Independent, charged 3 point calls",
+  "cache": {
+    "surface_rms_tolerance": 1e-10,
+    "initial": "Shared selected-start screening result in real arms"
+  },
+  "training_access": "Shape and split only for start distance and after all paths for final distance",
+  "geometry": "Full-chord certificate (29), spar thickness (91), spar area (1)",
+  "p2": {
+    "smooth_gain": 0.35,
+    "smooth_eps": 0.02,
+    "nominal_weight": [
+      0.045,
+      2.4
+    ],
+    "balance": [
+      0.5,
+      6.5
+    ]
+  },
+  "p4": {
+    "tolerance_multiplier": 0.85,
+    "damping": 0.25,
+    "mean_drag": 0.6,
+    "worst_drag": 0.4,
+    "worst_smooth_temperature": 0.2,
+    "curve_soft_weight": 0.08,
+    "scales": [
+      1.0,
+      0.5,
+      0.25
+    ],
+    "mean_drag_slack": 1e-05
+  },
+  "p1": {
+    "history": 18,
+    "spans": [
+      3,
+      5
+    ],
+    "history_radius": 0.012,
+    "history_decay": 0.006,
+    "history_min_chord": 0.0004,
+    "probes": 6,
+    "probe_radius": 0.006,
+    "probe_decay": 0.004,
+    "probe_min_chord": 0.00015,
+    "probe_weight": 2.0,
+    "ridge": 0.01,
+    "row_cap": 0.6,
+    "row_floor": 1e-06,
+    "coordinates": "raw CST and physical y"
+  }
+}

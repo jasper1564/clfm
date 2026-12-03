@@ -1,0 +1,381 @@
+{
+  "experiment": "CLFM-E35",
+  "arms": {
+    "mean": "original mean CD acceptance",
+    "mixed": "0.6 mean CD + 0.4 maximum CD acceptance"
+  },
+  "allowance": 1e-05,
+  "primary": "all 32 starts, paired terminal joint pass, include nonconvergence",
+  "secondary": "on jointly passing pairs compare mixed-minus-mean terminal weighted CD; report mean, median, wins/ties/losses",
+  "interpretation": "inspect lost or gained starts first; lower paired average weighted CD indicates a drag benefit on this cohort only",
+  "cost": "fresh point calls including independent endpoint; pre-existing selection costs excluded",
+  "seed": 20261201,
+  "case_tasks": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      11,
+      1
+    ],
+    [
+      12,
+      1
+    ],
+    [
+      13,
+      1
+    ],
+    [
+      14,
+      1
+    ],
+    [
+      15,
+      1
+    ],
+    [
+      16,
+      2
+    ],
+    [
+      17,
+      2
+    ],
+    [
+      18,
+      2
+    ],
+    [
+      19,
+      2
+    ],
+    [
+      20,
+      2
+    ],
+    [
+      21,
+      2
+    ],
+    [
+      22,
+      2
+    ],
+    [
+      23,
+      2
+    ],
+    [
+      24,
+      3
+    ],
+    [
+      25,
+      3
+    ],
+    [
+      26,
+      3
+    ],
+    [
+      27,
+      3
+    ],
+    [
+      28,
+      3
+    ],
+    [
+      29,
+      3
+    ],
+    [
+      30,
+      3
+    ],
+    [
+      31,
+      3
+    ]
+  ],
+  "steps": 100,
+  "tasks": [
+    {
+      "mode": "curve",
+      "cl_target": [
+        0.5537,
+        0.6495,
+        0.7216
+      ],
+      "cl_half_width": 0.04,
+      "cd_cap": [
+        0.0074,
+        0.0074,
+        0.00776
+      ],
+      "cm_target": -0.0554,
+      "cm_half_width": 0.014,
+      "cp_target": [
+        -0.8391941108786611,
+        -0.9989230978000707,
+        -1.0734766220873135,
+        -1.0900935654330115,
+        -1.0719192128271244,
+        -1.0270232622067081,
+        -0.9695018614993647,
+        -0.9069235397507754,
+        -0.846213243922215,
+        -0.7947845407114625,
+        -0.7373618165413535,
+        -0.6009544355100609,
+        -0.5336873762941488,
+        -0.4758662484690752,
+        -0.4168016317673037,
+        -0.35846473159150893,
+        -0.30228468652136187,
+        -0.24875263209932166,
+        -0.19712823847356903,
+        -0.1458692007064749,
+        -0.09230734002036284,
+        -0.03244320595232068,
+        0.042992209058085366,
+        0.14679763118440767,
+        0.2759163850931677,
+        0.05228906913191195,
+        0.04781155201863353,
+        0.06027001097243176,
+        0.06813947735976572,
+        0.07130188925161993,
+        0.07164652407468869,
+        0.07087997621995318,
+        0.06983414786277747,
+        0.06833006717147044,
+        0.06667236509058987,
+        0.06441998425850223,
+        0.06150358955251232,
+        0.058366625171367016,
+        0.055437088515894545,
+        0.05373482965882498,
+        0.05434146968420008,
+        0.05893474199918034,
+        0.06851002462441545,
+        0.08407879607277069,
+        0.10350218299693884,
+        0.11767470476552118,
+        0.12371902603858763,
+        0.1668539029768467
+      ],
+      "cp_rms": 0.085,
+      "cp_point_cap": 0.2,
+      "id": 0,
+      "reference_index": 4641,
+      "reference_path": "airfoil/naca_gen/4111_5.dat",
+      "design_cl_template": 0.66,
+      "train_separated_families": 43
+    },
+    {
+      "mode": "curve",
+      "cl_target": [
+        0.7699,
+        0.82,
+        0.8658
+      ],
+      "cl_half_width": 0.04,
+      "cd_cap": [
+        0.0074,
+        0.0074,
+        0.007690000000000001
+      ],
+      "cm_target": -0.1037,
+      "cm_half_width": 0.014,
+      "cp_target": [
+        -0.880730320855615,
+        -1.0953327227914704,
+        -1.1797880803517957,
+        -1.160036678173003,
+        -1.0961531588628763,
+        -1.0200880280280282,
+        -0.95181892004688,
+        -0.8962929248244119,
+        -0.8543075315975733,
+        -0.8210912273901809,
+        -0.7933204308338857,
+        -0.7694656855317465,
+        -0.7235978246707266,
+        -0.6462010705616829,
+        -0.5897573850566551,
+        -0.5280866824597489,
+        -0.4578030094136936,
+        -0.3823010799757436,
+        -0.3048673499366823,
+        -0.22651396515015707,
+        -0.14654558227317227,
+        -0.06278267152550884,
+        0.030375839421235507,
+        0.14102711751662977,
+        0.453890947446336,
+        0.26176124021574687,
+        0.20434808149605144,
+        0.17307104652450844,
+        0.14804606549936042,
+        0.12505064448350683,
+        0.10428359301812973,
+        0.08729836097035636,
+        0.07544743998229893,
+        0.06973030010807216,
+        0.0723470213650345,
+        0.0821478659397227,
+        0.0985698533246864,
+        0.12042306181081897,
+        0.14289043478260868,
+        0.1614571961956522,
+        0.17562362337197454,
+        0.1914494071146245,
+        0.25669769386501334,
+        0.28178643328724995,
+        0.27927546519193236,
+        0.2691615959495822,
+        0.24743691028660045,
+        0.2094079852125694
+      ],
+      "cp_rms": 0.085,
+      "cp_point_cap": 0.2,
+      "id": 1,
+      "reference_index": 506,
+      "reference_path": "airfoil/interpolated_uiuc/hq3512.dat",
+      "design_cl_template": 0.8,
+      "train_separated_families": 40
+    },
+    {
+      "mode": "features",
+      "cl_target": [
+        0.5708,
+        0.6534,
+        0.7194
+      ],
+      "cl_half_width": 0.04,
+      "cd_cap": [
+        0.0074,
+        0.0074,
+        0.00758
+      ],
+      "cm_target": -0.0612,
+      "cm_half_width": 0.014,
+      "cp_target": [
+        -1.0760737857900318,
+        0.10311035434612557,
+        0.35652617452076824,
+        0.04178744130618979
+      ],
+      "cp_half_width": 0.1,
+      "id": 2,
+      "reference_index": 8131,
+      "reference_path": "airfoil/naca_gen/1609_4.dat",
+      "design_cl_template": 0.66,
+      "train_separated_families": 42
+    },
+    {
+      "mode": "features",
+      "cl_target": [
+        0.757,
+        0.8417,
+        0.8903
+      ],
+      "cl_half_width": 0.04,
+      "cd_cap": [
+        0.0074,
+        0.0074,
+        0.00754
+      ],
+      "cm_target": -0.1045,
+      "cm_half_width": 0.014,
+      "cp_target": [
+        -1.1396036635260898,
+        0.182239835222152,
+        0.43175402983335937,
+        0.02939770696784405
+      ],
+      "cp_half_width": 0.1,
+      "id": 3,
+      "reference_index": 4585,
+      "reference_path": "airfoil/cst_gen/naca4412_cst_92.dat",
+      "design_cl_template": 0.8,
+      "train_separated_families": 36
+    }
+  ],
+  "solver": {
+    "alpha_deg": [
+      2.5,
+      3.0,
+      3.5
+    ],
+    "mach": 0.2,
+    "reynolds": 1000000.0,
+    "ncrit": 9.0,
+    "panels": 79,
+    "iterations": 200,
+    "cold_start_each_operating_point": true,
+    "trailing_edge_gap_chord": 0.0,
+    "timeout": 12.0,
+    "retry_from_adjacent": false
+  },
+  "python": "3.10.11",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "inputs": {
+    "current/multigoal_growth_10k/repartition_v2/dataset_10k_repartitioned.npz": "ce7d25593da75d8ed5d38d8d48d8cbf73f6ff868bdd658a80285b1883af7f4c9",
+    "current/multigoal_growth_10k/repartition_v2/tasks.json": "01dbd1a4f24b4e1bf8626ffeb2ce93ba35df9a223f2f429fb27c584f585e0a18",
+    "current/multigoal_growth_10k/stage_2/surrogate10k.npz": "14213b970895aa83bc8d472a08fd078058f603d5d9cc8a7243412b6da4b40a60",
+    "current/multigoal_growth_10k/stage_3_unseen_tasks/coordinates.npz": "765af805fc5c5f56dfca9bde1d7f8f0f159e3754be3fe5ae3259c6d4ffc0ea32",
+    "current/multigoal_growth_10k/stage_3_unseen_tasks/cfm_phys.npz": "117b21bc3af18a4df64e13d061a20c27f35b86ed62880ac48faf191c9eff5b22",
+    "airfoil_baseline/tools/xfoil.exe": "c17342f84ae260c2b11a74cd0e2fb8189a5f8954c6bb7a8467a0f27055c7faea",
+    "current/multigoal_growth_10k/gaussian_mainline_100/starts_32_gaussian.json": "d83e29ac7333873cd172afe20ac488fd8215fc03783016f00279c23ba451c7a5",
+    "current/multigoal_growth_10k/gaussian_mainline_100/start_screening_queries.json": "a846ce5ce373207c4cb033682f8d10de52cf9bbd38f80b1900cf154a06dc0e7b",
+    "current/multigoal_growth_10k/snapshots/pre_mixed_drag_acceptance/mainline_growth.py": "a0f7bbe500533da6e03898b4b2d7c7209ffcdac686c93d6823a6a8ff41319bc9",
+    "current/multigoal_growth_10k/mainline_growth.py": "c7e7386f4c7e652c26030831a8a70f902cecba3d5299fdc8cb5d1afd10137cdf",
+    "current/multigoal_growth_10k/unified_clfm.py": "06557dcf1047dacdcb2d4b0cf6e2b0aa6bed73cef120918239b27d7c4b5e4726",
+    "current/multigoal_growth_10k/e35_drag_acceptance.py": "80149567289297bde0b17f90bbc70c353f782547715520fb18641cb2e9b8884f"
+  }
+}
